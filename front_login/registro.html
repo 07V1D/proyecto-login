@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registro de usuario</h1>
+
+    <div id="mensaje" style="display: none; margin-bottom: 10px;"></div>
+
+    <form id="registroForm">
+        <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" required>
+        </div>
+
+        <div>
+            <label for="appelido">Apellido:</label>
+            <input type="text" id="appelido" required>
+        </div>
+
+        <div>
+            <label for="telefono">Telefono</label>
+            <input type="text" id="telefono" required>
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div>
+            <label for="clave">Contrasña</label>
+            <input type="password" id="clave" required>
+        </div>
+
+        <div>
+            <label for="ConfirmarClave">confirmar contraseña</label>
+            <input type="password" id="ConfirmarClave" required>
+        </div>
+
+        <button type="submit">registrarse</button>
+    </form>
+    <p>¿ya tienes una cuenta?<a href="login.html">iniciar sesion</a></p>
+</body>
+</html>
